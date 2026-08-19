@@ -1,0 +1,6 @@
+{
+  "name": "STUDENT360",
+  "description": "Hồ sơ học sinh · Ghi nhận mỗi ngày · Hiểu từng em - Ứng dụng dành cho giáo viên quản lý hồ sơ 360°, điểm danh ngoại lệ, ghi nhận nhanh, phân tích AI và sơ đồ lớp học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
